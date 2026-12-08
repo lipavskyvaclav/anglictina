@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tornádo v Oakridge – Past Simple vs. Past Continuous</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Smooth scrolling and subtle custom styling for inline pills */
+    html {
+      scroll-behavior: smooth;
+    }
+    .story-text {
+      line-height: 2.35;
+    }
+    @media (min-width: 640px) {
+      .story-text {
+        line-height: 2.25;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans antialiased min-h-screen">
+
+  <!-- Horní hlavička v bouřkových tónech -->
+  <header class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white shadow-lg">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-7 sm:py-9">
+      <div class="flex items-center gap-2.5 text-indigo-300 text-xs sm:text-sm font-semibold uppercase tracking-wider mb-2">
+        <!-- Ikona tornáda / bouře (SVG) -->
+        <svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 7h18M5 11h14M8 15h8M11 19h2" />
+        </svg>
+        <span>Angličtina • 8. třída • Gramatické cvičení</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+        Tornádo v Oakridge
+      </h1>
+      <p class="mt-2 text-slate-300 text-sm sm:text-base leading-relaxed">
+        Vyber v příběhu správný minulý čas (<strong class="text-white font-semibold">Past Simple</strong> nebo <strong class="text-white font-semibold">Past Continuous</strong>). Příběh je rozdělený na dvě části – po první části si můžeš odpovědi rovnou zkontrolovat, abys ve druhé neopakoval/a stejné chyby.
+      </p>
+    </div>
+  </header>
+
+  <!-- Hlavní obsah -->
+  <main class="max-w-3xl mx-auto px-3 sm:px-6 py-6 sm:py-8 space-y-6">
+
+    <!-- Sbalitelný gramatický tahák -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <button
+        id="cheatSheetToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="cheatSheetContent"
+        class="w-full flex items-center justify-between gap-3 px-4 sm:px-6 py-4 text-left hover:bg-slate-50 transition-colors focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500"
+      >
+        <div class="flex items-center gap-3">
+          <span class="flex items-center justify-center w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </span>
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">Rychlý tahák: Past Simple vs. Past Continuous</h2>
+            <p class="text-xs sm:text-sm text-slate-500">Klikni pro zobrazení nebo skrytí přehledu pravidel</p>
+          </div>
+        </div>
+        <svg id="cheatSheetChevron" class="w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+
+      <div id="cheatSheetContent" class="hidden border-t border-slate-200 px-4 sm:px-6 py-5 bg-slate-50/70">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Past Simple -->
+          <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-indigo-100 text-indigo-800 text-xs font-bold uppercase tracking-wide mb-2.5">
+              Past Simple (minulý prostý)
+            </div>
+            <p class="text-xs text-slate-500 mb-3 font-medium">tvar: <code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-700">-ed</code> nebo 2. tvar slovesa (<em>ran, knew</em>)</p>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li class="flex items-start gap-2">
+                <span class="text-indigo-600 font-bold mt-0.5">•</span>
+                <span><strong>Dokončené děje:</strong> něco se stalo a skončilo (<em>The storm finally passed.</em>).</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-indigo-600 font-bold mt-0.5">•</span>
+                <span><strong>Posloupnost dějů:</strong> děje jdoucí rychle za sebou (<em>She looked up and noticed...</em>).</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-indigo-600 font-bold mt-0.5">•</span>
+                <span><strong>Náhlé přerušení:</strong> krátký děj, který přeruší delší činnost – často po <em>when</em> nebo se <em>suddenly</em>.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-indigo-600 font-bold mt-0.5">•</span>
+                <span><strong>Stavová slovesa (stative verbs):</strong> <em>know, want, believe</em> – nepoužívají se v průběhovém čase.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Past Continuous -->
+          <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-100 text-sky-800 text-xs font-bold uppercase tracking-wide mb-2.5">
+              Past Continuous (minulý průběhový)
+            </div>
+            <p class="text-xs text-slate-500 mb-3 font-medium">tvar: <code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-700">was / were + -ing</code></p>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li class="flex items-start gap-2">
+                <span class="text-sky-600 font-bold mt-0.5">•</span>
+                <span><strong>Probíhající děj v konkrétní čas:</strong> co přesně probíhalo (<em>At 4:00 PM, he was mowing...</em>).</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-600 font-bold mt-0.5">•</span>
+                <span><strong>Delší děj na pozadí / kulisa:</strong> atmosféra scény nebo činnost přerušená jinou událostí (často <em>while, just as</em>).</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-sky-600 font-bold mt-0.5">•</span>
+                <span><strong>Dva souběžné děje:</strong> dvě delší činnosti probíhající současně se spojkou <em>while</em>.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontejner pro obě části příběhu -->
+    <div id="partsContainer" class="space-y-6"></div>
+
+    <!-- Celkové shrnutí (zobrazí se po kontrole obou částí) -->
+    <section id="overallSummary" class="hidden bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 text-white rounded-2xl shadow-lg p-6 sm:p-8 border border-indigo-700/50">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-indigo-500/30 text-indigo-200 text-xs font-semibold uppercase tracking-wider mb-2">
+            Celkový výsledek
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold" id="overallTitle">Skvělá práce!</h2>
+          <p class="mt-1.5 text-slate-300 text-sm sm:text-base" id="overallMessage"></p>
+        </div>
+        <div class="flex items-center gap-3 bg-white/10 backdrop-blur-sm px-5 py-3.5 rounded-2xl border border-white/15 shrink-0 self-start sm:self-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-sky-300" id="overallScoreText">0 / 20</div>
+          <div class="text-xs text-slate-300 leading-tight">správných<br />odpovědí</div>
+        </div>
+      </div>
+      <!-- Progress bar -->
+      <div class="mt-5 w-full bg-white/15 rounded-full h-3 overflow-hidden">
+        <div id="overallProgressBar" class="bg-gradient-to-r from-sky-400 to-emerald-400 h-3 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-3xl mx-auto px-4 py-6 text-center text-xs text-slate-500">
+    Interaktivní procvičování anglické gramatiky • Past Simple vs. Past Continuous
+  </footer>
+
+  <script>
+    // =========================================================================
+    // DATA: Přesný text příběhu, možnosti, správné odpovědi a česká vysvětlení
+    // =========================================================================
+    const PARTS = [
+      {
+        id: 1,
+        badge: '1. část',
+        title: 'Příchod bouře',
+        subtitle: 'The Approach',
+        paragraphs: [
+          [
+            'At 4:00 PM on Saturday, Mr. Miller ',
+            {
+              id: 1,
+              options: ['mowed', 'was mowing'],
+              correct: 'was mowing',
+              snippet: 'At 4:00 PM on Saturday, Mr. Miller [was mowing] the lawn...',
+              explanation:
+                'Popisujeme děj, který probíhal v přesně určený okamžik v minulosti („At 4:00 PM“). Varianta „mowed“ by znamenala, že trávník v tu chvíli dokončil nebo posekal jednorázově, což nedává smysl s časovým údajem a souběžným dějem po „while“.'
+            },
+            ' the lawn while his daughter Clara ',
+            {
+              id: 2,
+              options: ['was reading', 'read'],
+              correct: 'was reading',
+              snippet: '...while his daughter Clara [was reading] a book on the porch.',
+              explanation:
+                'Spojka „while“ (zatímco) propojuje dva delší děje, které probíhaly současně. Varianta „read“ (minulý prostý) nevyjadřuje probíhající děj na pozadí.'
+            },
+            ' a book on the porch.'
+          ],
+          [
+            'Across the town of Oakridge, dozens of people ',
+            {
+              id: 3,
+              options: ['shopped', 'were shopping'],
+              correct: 'were shopping',
+              snippet: '...dozens of people [were shopping] at the local farmers\' market when...',
+              explanation:
+                'Nakupování na trhu je delší děj na pozadí, který byl náhle přerušen jinou událostí („when...“). Varianta „shopped“ by neukázala, že lidé byli uprostřed nakupování v momentě, kdy se obloha změnila.'
+            },
+            " at the local farmers' market when the sky suddenly ",
+            {
+              id: 4,
+              options: ['was turning', 'turned'],
+              correct: 'turned',
+              snippet: '...when the sky suddenly [turned] an eerie shade of green.',
+              explanation:
+                'Změna barvy oblohy je náhlá, jednorázová událost („suddenly“), která přerušila probíhající děj. Průběhový čas „was turning“ by znamenal pomalý proces, který se nehodí k příslovci „suddenly“ v přerušeném ději.'
+            },
+            ' an eerie shade of green.'
+          ],
+          [
+            'Clara ',
+            {
+              id: 5,
+              options: ['looked', 'was looking'],
+              correct: 'looked',
+              snippet: 'Clara [looked] up from her book and...',
+              explanation:
+                'Jedná se o rychlý, krátký a dokončený děj v posloupnosti událostí (vzhlédla a všimla si). Průběhový čas „was looking“ by znamenal, že zvedání hlavy trvalo dlouho a sloužilo jako pozadí pro jiný děj.'
+            },
+            ' up from her book and ',
+            {
+              id: 6,
+              options: ['was noticing', 'noticed'],
+              correct: 'noticed',
+              snippet: '...and [noticed] a strange, heavy silence.',
+              explanation:
+                'Sloveso „notice“ (všimnout si) vyjadřuje okamžitý vjem a navíc jde o druhý dokončený děj v řadě. V průběhovém čase „was noticing“ se v tomto významu nepoužívá.'
+            },
+            ' a strange, heavy silence.'
+          ],
+          [
+            'Just as Mr. Miller ',
+            {
+              id: 7,
+              options: ['was turning', 'turned'],
+              correct: 'was turning',
+              snippet: 'Just as Mr. Miller [was turning] off the lawnmower...',
+              explanation:
+                'Spojení „Just as“ (právě když) zachycuje člověka přesně uprostřed probíhající činnosti, kterou něco přeruší. Varianta „turned“ by naznačovala, že sekačku už stihl vypnout, a teprve potom začaly sirény.'
+            },
+            " off the lawnmower, the town's emergency sirens ",
+            {
+              id: 8,
+              options: ['were starting', 'started'],
+              correct: 'started',
+              snippet: "...the town's emergency sirens [started] to wail.",
+              explanation:
+                'Spuštění sirén je náhlá událost, která přerušila vypínání sekačky. Sloveso „start“ popisuje samotný okamžik začátku, takže průběhový čas „were starting“ zde nedává smysl.'
+            },
+            ' to wail.'
+          ],
+          [
+            'Nobody in the neighborhood ',
+            {
+              id: 9,
+              options: ['was knowing', 'knew'],
+              correct: 'knew',
+              snippet: 'Nobody in the neighborhood [knew] how close the funnel cloud was...',
+              explanation:
+                '„Know“ (vědět) je stavové sloveso (stative verb) – vyjadřuje stav mysli, nikoli činnost. Stavová slovesa v angličtině v průběhovém čase („was knowing“) nepoužíváme.'
+            },
+            ' how close the funnel cloud was, but everyone immediately ',
+            {
+              id: 10,
+              options: ['ran', 'was running'],
+              correct: 'ran',
+              snippet: '...but everyone immediately [ran] indoors.',
+              explanation:
+                'Okamžitá, rychlá reakce („immediately“), která posouvá děj dál. Průběhový čas „was running“ by popisoval jen kulisu na pozadí, ne náhlou reakci všech sousedů.'
+            },
+            ' indoors.'
+          ]
+        ]
+      },
+      {
+        id: 2,
+        badge: '2. část',
+        title: 'V oku bouře a poté',
+        subtitle: 'Inside the Storm',
+        paragraphs: [
+          [
+            'The Millers ',
+            {
+              id: 11,
+              options: ['were hurrying', 'hurried'],
+              correct: 'hurried',
+              snippet: 'The Millers [hurried] down to the basement and...',
+              explanation:
+                'Jde o první ze dvou rychlých, na sebe navazujících dokončených dějů (spěchali dolů a zamkli dveře). Průběhový čas „were hurrying“ by naznačoval, že ještě nedoběhli dolů, když zamykali dveře.'
+            },
+            ' down to the basement and ',
+            {
+              id: 12,
+              options: ['locked', 'were locking'],
+              correct: 'locked',
+              snippet: '...and [locked] the heavy wooden door behind them.',
+              explanation:
+                'Druhý krátký, dokončený děj v posloupnosti hned po seběhnutí do sklepa. Zamknutí dveří je jednorázový úkon, proto nejde použít průběhový čas „were locking“.'
+            },
+            ' the heavy wooden door behind them.'
+          ],
+          [
+            'While they ',
+            {
+              id: 13,
+              options: ['huddled', 'were huddling'],
+              correct: 'were huddling',
+              snippet: 'While they [were huddling] under the sturdy stairs...',
+              explanation:
+                'Po spojce „While“ stojí delší děj na pozadí (krčili se pod schody), během kterého se stalo něco jiného. Varianta „huddled“ by nezdůraznila, že tato situace trvala po celou dobu řádění tornáda.'
+            },
+            ' under the sturdy stairs, the tornado ',
+            {
+              id: 14,
+              options: ['was ripping', 'ripped'],
+              correct: 'ripped',
+              snippet: '...the tornado [ripped] the roof off the Oakridge library...',
+              explanation:
+                'Stržení střechy knihovny je konkrétní, jednorázová událost, která se stala během toho, co se rodina schovávala. Varianta „was ripping“ se nehodí pro náhlou dokončenou událost uprostřed jiného děje.'
+            },
+            ' the roof off the Oakridge library two streets away.'
+          ],
+          [
+            "Inside the dark cellar, Clara's little brother ",
+            {
+              id: 15,
+              options: ['was crying', 'cried'],
+              correct: 'was crying',
+              snippet: "...Clara's little brother [was crying] loudly while...",
+              explanation:
+                'Popisujeme dva delší děje, které probíhaly souběžně a vytvářely atmosféru ve sklepě (bratr plakal, zatímco vítr vyl). Minulý prostý čas „cried“ by nepůsobil jako probíhající kulisa scény.'
+            },
+            ' loudly while the fierce wind ',
+            {
+              id: 16,
+              options: ['howled', 'was howling'],
+              correct: 'was howling',
+              snippet: '...while the fierce wind [was howling] like a freight train outside.',
+              explanation:
+                'Druhý ze dvou souběžně probíhajících dějů po spojce „while“. Varianta „howled“ nevyjadřuje, že vítr vyl nepřetržitě ve stejnou chvíli, kdy chlapec plakal.'
+            },
+            ' like a freight train outside.'
+          ],
+          [
+            'While Mr. Miller ',
+            {
+              id: 17,
+              options: ['checked', 'was checking'],
+              correct: 'was checking',
+              snippet: 'While Mr. Miller [was checking] the flashlight...',
+              explanation:
+                'Kontrola baterky je probíhající činnost po spojce „While“, kterou náhle přerušil pád stromu. Kdybychom použili „checked“, znamenalo by to dokončený děj, nikoli činnost přerušenou pádem stromu.'
+            },
+            ' the flashlight, a massive oak tree suddenly ',
+            {
+              id: 18,
+              options: ['crashed', 'was crashing'],
+              correct: 'crashed',
+              snippet: '...a massive oak tree suddenly [crashed] onto their garage!',
+              explanation:
+                'Náhlý, krátký a dramatický děj („suddenly“), který přerušil probíhající činnost. Průběhový čas „was crashing“ by zbytečně protahoval okamžitý náraz.'
+            },
+            ' onto their garage!'
+          ],
+          [
+            'Ten minutes later, the storm finally ',
+            {
+              id: 19,
+              options: ['passed', 'was passing'],
+              correct: 'passed',
+              snippet: 'Ten minutes later, the storm finally [passed].',
+              explanation:
+                'Příslovce „finally“ a časový posun „Ten minutes later“ označují dokončenou událost – bouře přešla a skončila. Průběhový čas „was passing“ by znamenal, že bouře teprve odcházela a ještě neskončila.'
+            },
+            '. When the family stepped outside, the sun ',
+            {
+              id: 20,
+              options: ['shone', 'was shining'],
+              correct: 'was shining',
+              snippet: 'When the family stepped outside, the sun [was shining] over the quiet, damaged streets...',
+              explanation:
+                'Když rodina vyšla ven („When the family stepped outside“), slunce už svítilo – jde o popis scény a děje, který v daném okamžiku probíhal na pozadí. Minulý prostý čas „shone“ by v této větě zněl, jako by slunce začalo svítit teprve jako reakce na to, že vyšli ven.'
+            },
+            ' over the quiet, damaged streets of Oakridge.'
+          ]
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // STAV APLIKACE
+    // =========================================================================
+    const state = {
+      answers: {}, // { gapId: selectedString }
+      checked: { 1: false, 2: false },
+      showAllExplanations: { 1: false, 2: false }
+    };
+
+    // Pomocná funkce pro získání všech mezer (gaps) v dané části
+    function getPartGaps(partId) {
+      const part = PARTS.find(p => p.id === partId);
+      const gaps = [];
+      part.paragraphs.forEach(para => {
+        para.forEach(item => {
+          if (typeof item === 'object') gaps.push(item);
+        });
+      });
+      return gaps;
+    }
+
+    // =========================================================================
+    // VYKRESLOVÁNÍ (RENDER)
+    // =========================================================================
+    function renderAll() {
+      const container = document.getElementById('partsContainer');
+      container.innerHTML = '';
+
+      PARTS.forEach(part => {
+        const gaps = getPartGaps(part.id);
+        const isChecked = state.checked[part.id];
+        let correctCount = 0;
+        let unansweredCount = 0;
+
+        if (isChecked) {
+          gaps.forEach(g => {
+            if (!state.answers[g.id]) {
+              unansweredCount++;
+            } else if (state.answers[g.id] === g.correct) {
+              correctCount++;
+            }
+          });
+        }
+
+        const section = document.createElement('section');
+        section.className = 'bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden';
+        section.id = `part-section-${part.id}`;
+
+        // Hlavička části
+        const scoreBadgeHtml = isChecked
+          ? `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-bold ${
+              correctCount === gaps.length
+                ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
+                : correctCount >= 7
+                ? 'bg-sky-100 text-sky-800 border border-sky-200'
+                : 'bg-amber-100 text-amber-800 border border-amber-200'
+            }">Skóre: ${correctCount} / ${gaps.length}</span>`
+          : `<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-500">${gaps.length} doplňovaček</span>`;
+
+        let paragraphsHtml = '';
+        part.paragraphs.forEach(para => {
+          let lineHtml = '';
+          para.forEach(segment => {
+            if (typeof segment === 'string') {
+              lineHtml += segment;
+            } else {
+              lineHtml += renderGapPill(segment, part.id);
+            }
+          });
+          paragraphsHtml += `<p class="story-text text-slate-800 text-[15.5px] sm:text-[17px]">${lineHtml}</p>`;
+        });
+
+        // Tlačítka pro ovládání části
+        const controlsHtml = `
+          <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onclick="checkPart(${part.id})"
+              class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white font-semibold text-sm sm:text-base shadow-sm transition-all cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              Zkontrolovat ${part.id}. část
+            </button>
+            <button
+              type="button"
+              onclick="resetPart(${part.id})"
+              class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium text-sm transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              Vymazat ${part.id}. část
+            </button>
+          </div>
+        `;
+
+        // Panel se zpětnou vazbou
+        const feedbackHtml = isChecked ? renderFeedbackPanel(part, gaps, correctCount, unansweredCount) : '';
+
+        section.innerHTML = `
+          <div class="bg-slate-50 border-b border-slate-200 px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-lg bg-indigo-600 text-white text-xs font-bold uppercase tracking-wide">${part.badge}</span>
+                <span class="text-xs font-medium text-slate-500 italic">${part.subtitle}</span>
+              </div>
+              <h2 class="mt-1 text-lg sm:text-xl font-bold text-slate-900">${part.title}</h2>
+            </div>
+            ${scoreBadgeHtml}
+          </div>
+          <div class="px-4 sm:px-6 py-5 sm:py-6 space-y-4">
+            ${paragraphsHtml}
+            ${controlsHtml}
+          </div>
+          ${feedbackHtml}
+        `;
+
+        container.appendChild(section);
+      });
+
+      renderOverallSummary();
+    }
+
+    // Vykreslení jedné inline volby (segmented pill)
+    function renderGapPill(gap, partId) {
+      const selected = state.answers[gap.id];
+      const isChecked = state.checked[partId];
+
+      // Určení rámečku celé pilulky podle stavu kontroly
+      let wrapperBorder = 'border-slate-300 bg-slate-100';
+      if (isChecked) {
+        if (!selected) {
+          wrapperBorder = 'border-amber-400 bg-amber-50 ring-2 ring-amber-200';
+        } else if (selected === gap.correct) {
+          wrapperBorder = 'border-emerald-400 bg-emerald-50';
+        } else {
+          wrapperBorder = 'border-rose-400 bg-rose-50';
+        }
+      }
+
+      const buttonsHtml = gap.options
+        .map((opt, idx) => {
+          const isSelected = selected === opt;
+          let btnClasses =
+            'px-2.5 sm:px-3 py-1.5 text-sm font-medium rounded-lg transition-all cursor-pointer select-none leading-snug ';
+
+          if (isChecked) {
+            if (isSelected && opt === gap.correct) {
+              btnClasses += 'bg-emerald-600 text-white shadow-sm font-semibold';
+            } else if (isSelected && opt !== gap.correct) {
+              btnClasses += 'bg-rose-600 text-white shadow-sm font-semibold line-through decoration-white/70';
+            } else if (!isSelected && opt === gap.correct && selected) {
+              // Jemně naznačit správnou variantu, pokud žák zvolil špatnou
+              btnClasses += 'text-emerald-800 bg-emerald-100/80 font-semibold';
+            } else {
+              btnClasses += 'text-slate-500 hover:bg-slate-200/70';
+            }
+          } else {
+            if (isSelected) {
+              btnClasses += 'bg-indigo-600 text-white shadow-sm font-semibold';
+            } else {
+              btnClasses += 'text-slate-700 hover:bg-white hover:text-indigo-700';
+            }
+          }
+
+          // Malé oddělovací lomítko mezi možnostmi
+          const divider =
+            idx === 0
+              ? '<span class="text-slate-300 text-xs select-none px-0.5" aria-hidden="true">/</span>'
+              : '';
+
+          return `<button type="button" onclick="selectOption(${gap.id}, '${opt.replace(/'/g, "\\'")}', ${partId})" class="${btnClasses}" aria-pressed="${isSelected}">${opt}</button>${divider}`;
+        })
+        .join('');
+
+      return `<span class="inline-flex items-center align-baseline mx-1 my-1 p-0.5 rounded-xl border ${wrapperBorder} shadow-xs"><span class="text-[11px] font-bold text-slate-400 pl-1.5 pr-1 select-none">${gap.id}.</span>${buttonsHtml}</span>`;
+    }
+
+    // Vykreslení panelu zpětné vazby pod danou částí
+    function renderFeedbackPanel(part, gaps, correctCount, unansweredCount) {
+      const mistakes = gaps.filter(g => state.answers[g.id] && state.answers[g.id] !== g.correct);
+      const unanswered = gaps.filter(g => !state.answers[g.id]);
+      const showAll = state.showAllExplanations[part.id];
+
+      // Jaké položky zobrazit v seznamu vysvětlení
+      const itemsToDisplay = showAll ? gaps : mistakes;
+
+      let statusBanner = '';
+      if (unansweredCount > 0) {
+        statusBanner = `
+          <div class="rounded-xl bg-amber-50 border border-amber-200 p-3.5 text-sm text-amber-900 flex items-start gap-2.5">
+            <svg class="w-5 h-5 text-amber-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+            </svg>
+            <div>
+              <strong>Nezapomeň doplnit všechny věty!</strong> V této části ti ještě zbývá vybrat odpověď u ${
+                unansweredCount === 1 ? '1 mezery' : `${unansweredCount} mezer`
+              } (označeno žlutě).
+            </div>
+          </div>
+        `;
+      } else if (mistakes.length === 0) {
+        statusBanner = `
+          <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-4 text-sm sm:text-base text-emerald-900 flex items-start gap-3">
+            <svg class="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <div>
+              <strong class="font-bold">Bezchybný výsledek (${correctCount} / ${gaps.length})!</strong>
+              <p class="mt-0.5 text-emerald-800 text-sm">Všechny minulé časy v ${part.id}. části máš naprosto správně. Pokud chceš, můžeš si níže rozkliknout vysvětlení ke všem větám.</p>
+            </div>
+          </div>
+        `;
+      } else {
+        statusBanner = `
+          <div class="rounded-xl bg-slate-100 border border-slate-200 p-3.5 text-sm text-slate-800 flex items-center justify-between gap-3">
+            <span>Máš <strong>${correctCount} z ${gaps.length}</strong> správně. Níže najdeš vysvětlení ke všem chybám, abys věděl/a, proč je správná druhá varianta:</span>
+          </div>
+        `;
+      }
+
+      // Seznam vysvětlení
+      let cardsHtml = '';
+      if (itemsToDisplay.length > 0) {
+        cardsHtml = itemsToDisplay
+          .map(g => {
+            const userAns = state.answers[g.id];
+            const isCorrect = userAns === g.correct;
+            const isMissing = !userAns;
+
+            const cardBorder = isMissing
+              ? 'border-amber-200 bg-amber-50/40'
+              : isCorrect
+              ? 'border-emerald-200 bg-emerald-50/40'
+              : 'border-rose-200 bg-rose-50/40';
+
+            const badgeHtml = isMissing
+              ? `<span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-800 text-xs font-bold">Nevyplněno</span>`
+              : isCorrect
+              ? `<span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold">Správně</span>`
+              : `<span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 text-xs font-bold">Chyba</span>`;
+
+            const comparisonHtml = isMissing
+              ? `<div class="text-xs sm:text-sm text-slate-700 mt-1.5">Správně: <strong class="text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">${g.correct}</strong></div>`
+              : isCorrect
+              ? `<div class="text-xs sm:text-sm text-slate-700 mt-1.5">Tvá odpověď: <strong class="text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">${userAns}</strong></div>`
+              : `<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-slate-700 mt-1.5">
+                  <span>Tvá volba: <strong class="text-rose-700 bg-rose-100 px-1.5 py-0.5 rounded line-through">${userAns}</strong></span>
+                  <span>Správně: <strong class="text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">${g.correct}</strong></span>
+                </div>`;
+
+            return `
+              <div class="rounded-xl border ${cardBorder} p-3.5 sm:p-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-slate-500 uppercase tracking-wide">Věta č. ${g.id}</span>
+                  ${badgeHtml}
+                </div>
+                <p class="mt-1 text-sm font-medium text-slate-900 italic">„${g.snippet}“</p>
+                ${comparisonHtml}
+                <p class="mt-2 text-sm text-slate-700 leading-relaxed">${g.explanation}</p>
+              </div>
+            `;
+          })
+          .join('');
+      }
+
+      return `
+        <div class="bg-slate-50/90 border-t border-slate-200 px-4 sm:px-6 py-5 space-y-4">
+          ${statusBanner}
+
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <h3 class="text-sm font-bold text-slate-700 uppercase tracking-wide">
+              ${showAll ? `Vysvětlení ke všem větám (${part.id}. část)` : mistakes.length > 0 ? `Vysvětlení chyb (${mistakes.length})` : 'Vysvětlení'}
+            </h3>
+            <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-indigo-700 cursor-pointer select-none bg-indigo-50 hover:bg-indigo-100 px-3 py-1.5 rounded-lg transition-colors">
+              <input
+                type="checkbox"
+                ${showAll ? 'checked' : ''}
+                onchange="toggleShowAll(${part.id})"
+                class="w-4 h-4 rounded border-indigo-300 text-indigo-600 focus:ring-indigo-500 cursor-pointer"
+              />
+              <span>Zobrazit vysvětlení ke všem větám</span>
+            </label>
+          </div>
+
+          ${cardsHtml ? `<div class="space-y-3">${cardsHtml}</div>` : ''}
+        </div>
+      `;
+    }
+
+    // Celkové shrnutí po kontrole obou částí
+    function renderOverallSummary() {
+      const summaryEl = document.getElementById('overallSummary');
+      if (!state.checked[1] || !state.checked[2]) {
+        summaryEl.classList.add('hidden');
+        return;
+      }
+
+      const allGaps = [...getPartGaps(1), ...getPartGaps(2)];
+      const totalCorrect = allGaps.filter(g => state.answers[g.id] === g.correct).length;
+      const pct = Math.round((totalCorrect / allGaps.length) * 100);
+
+      let title = '';
+      let msg = '';
+      if (totalCorrect === 20) {
+        title = 'Absolutní špička!';
+        msg = 'Neudělal/a jsi ani jednu chybu. Rozdíl mezi Past Simple a Past Continuous ve vyprávění ovládáš skvěle!';
+      } else if (totalCorrect >= 16) {
+        title = 'Výborný výsledek!';
+        msg = 'Máš to skoro bez chyby. Mrkni ještě na vysvětlení u těch pár zaváhání a příště to bude za 20 z 20.';
+      } else if (totalCorrect >= 12) {
+        title = 'Dobrá práce!';
+        msg = 'Základ už ti jde pěkně. Projdi si vysvětlení u chyb – hlavně si všímej spojek „while“, „when“ a „suddenly“.';
+      } else {
+        title = 'Nevzdávej to, potrénujeme to!';
+        msg = 'Přečti si nahoře Rychlý tahák a projdi si vysvětlení u chyb. Pak si klidně jednu nebo obě části vymaž a zkus to znovu.';
+      }
+
+      document.getElementById('overallTitle').textContent = title;
+      document.getElementById('overallMessage').textContent = msg;
+      document.getElementById('overallScoreText').textContent = `${totalCorrect} / ${allGaps.length}`;
+      document.getElementById('overallProgressBar').style.width = `${pct}%`;
+      summaryEl.classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // INTERAKCE UŽIVATELE
+    // =========================================================================
+    function selectOption(gapId, value, partId) {
+      state.answers[gapId] = value;
+      // Pokud žák změní odpověď po kontrole, necháme ho rovnou vidět aktualizovaný výběr
+      // a zrušíme stav kontroly pro tuto část, aby si mohl opravenou část znovu zkontrolovat
+      if (state.checked[partId]) {
+        state.checked[partId] = false;
+      }
+      renderAll();
+    }
+
+    function checkPart(partId) {
+      state.checked[partId] = true;
+      renderAll();
+    }
+
+    function resetPart(partId) {
+      const gaps = getPartGaps(partId);
+      gaps.forEach(g => {
+        delete state.answers[g.id];
+      });
+      state.checked[partId] = false;
+      state.showAllExplanations[partId] = false;
+      renderAll();
+    }
+
+    function toggleShowAll(partId) {
+      state.showAllExplanations[partId] = !state.showAllExplanations[partId];
+      renderAll();
+    }
+
+    // Sbalování a rozbalování gramatického taháku
+    document.getElementById('cheatSheetToggle').addEventListener('click', () => {
+      const content = document.getElementById('cheatSheetContent');
+      const chevron = document.getElementById('cheatSheetChevron');
+      const btn = document.getElementById('cheatSheetToggle');
+      const isHidden = content.classList.contains('hidden');
+
+      content.classList.toggle('hidden');
+      chevron.classList.toggle('rotate-180', isHidden);
+      btn.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    // Prvotní vykreslení
+    renderAll();
+  </script>
+</body>
+</html>
